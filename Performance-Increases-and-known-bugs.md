@@ -1,0 +1,46 @@
+# PrimeHack isn't working because of....
+
+These are the most common problem(s):
+* I cannot select my visor/beams! Please refer to [PrimeHack's settings to select your beam/visor buttons.](https://github.com/shiiion/Ishiiruka/wiki/Installation#primehack--fps-settings)
+
+# Visual Glitches
+
+There isn't one perfect configuration for Dolphin, results vary based on hardware, software and drivers.
+Here are some known problems and solutions:
+
+* Screen flickering, sometimes crashes and general visual glitches can often be solved by enabling GPU Sync, however this can cause a small performance hit:
+![](https://i.imgur.com/i59iLRV.png)
+
+* Prime 2 Scan Visor not working: Disable EFB to Texture, as this breaks Prime 2's scan visor.
+![](https://i.imgur.com/3ZSeIBU.png)
+
+Sometimes this setting is required to prevent crashes/glitches, so a work-around is binding a key to toggle EFB To Texture by going to `Options > HotKeys > Graphics`:
+![](https://i.imgur.com/sE4YnEL.png)
+
+# Performance Increases
+
+Once again, people get different results on different hardware, but there are some known speedups.
+
+* Enable **Dual Core** and (if you want faster loading times) **Speed up Disc Transfer Rate**
+
+![](https://i.imgur.com/Kioll9J.png)
+
+* **Skip EFB Access from CPU**
+
+![](https://i.imgur.com/NXJ4oBw.png)
+
+## Enhancements tab
+
+**These settings depend on what your hardware can take and what kind of hardware you have, so to get the best settings for you, we recommend you try things.**
+
+* **Anti-Aliasing**, on some computers, this setting can really destroy performance. If you're having issues, try reducing it. (I personally disable it entirely and my game looks great)
+
+![](https://i.imgur.com/agHmDjI.png)
+
+## General tab
+* **Shader Compilation: Asynchronous**, this setting can reduce stuttering, particularly when loading new rooms.
+
+![](https://i.imgur.com/td2pU0O.png)
+# Known Bugs
+This is a list of some bugs we're aware of and planning to fix. If there are any missing, please report them on the [PrimeHack Discord](https://discord.gg/tchQne2).
+* Problems scanning small objects, particular to MP3
