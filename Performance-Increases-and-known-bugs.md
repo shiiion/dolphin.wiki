@@ -1,4 +1,4 @@
-Note: Some UI may look different, this is because this a modified version of the information for Ishiiruka to make it relevant with the new Dolphin. All information still applies.
+Note: Some UI may look different, this is because this an updated page of the information originally written for Ishiiruka. All information applies.
 # PrimeHack isn't working because of....
 
 These are the most common problem(s):
