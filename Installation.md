@@ -33,5 +33,4 @@ Regular controls are in the `General and Options`
 ***
 
 # Guide to solving glitches and improving performance
-Note this page is for the Ishiiruka version of PrimeHack, some of this might not apply anymore!
-[Performance Increases and Bug Fixes](https://github.com/shiiion/Ishiiruka/wiki/Performance-Increases-and-known-bugs)
+[Performance Increases and Bug Fixes](https://github.com/shiiion/dolphin/wiki/Performance-Increases-and-known-bugs)
