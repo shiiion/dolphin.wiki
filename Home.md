@@ -4,7 +4,7 @@ This guide was written by SirMangler. We're always looking to improve this knowl
 
 # Contents
 * [Installation Guide](https://github.com/shiiion/Dolphin/wiki/Installation)
-* [Performance Increases and Bug Fixes ](https://github.com/shiiion/Ishiiruka/wiki/Performance-Increases-and-known-bugs) (Note this is for Ishiiruka, some things may not apply, others will be the same!)
+* [Performance Increases and Bug Fixes ](https://github.com/shiiion/dolphin/wiki/Performance-Increases-and-known-bugs) 
 
 ## Discord
 https://discord.gg/tchQne2
