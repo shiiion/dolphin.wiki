@@ -26,7 +26,7 @@ https://dolphin-emu.org/docs/guides/ripping-games/
 # Control Profiles
 ## PrimeHack & FPS Settings
 To modify the PrimeHack settings, go to `Controllers > Emulated Wii Remote Configure > PrimeHack`
-Regular controls are in the `General and Options`
+Regular/wiimote controls are in the `General and Options` and `Extension` for Nunchuk.
 ![](https://i.imgur.com/Bg2XlQ3.png)
 
 
