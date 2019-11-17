@@ -1,3 +1,4 @@
+[Installation Video Guide](https://www.youtube.com/watch?v=z-TLzIwB-1k)
 # Using PrimeHack Updater
 To automatically install/update PrimeHack, download and run [PrimeHack Updater from here](https://github.com/SirMangler/PrimeHack-Updater/releases) in it's own folder.
 ![](https://i.imgur.com/MiLJoQH.png)
