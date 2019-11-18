@@ -34,7 +34,7 @@ Regular/wiimote controls are in the `General and Options` and `Extension` for Nu
 
 # Prime 3 Motion Controls
 There's no perfect setup for this. However this setup does seem to be tolerable for passing the motion puzzles in Prime 3.
-![](https://i.imgur.com/zbOKWHP.png)
+![](https://i.imgur.com/3lXKed3.png)
 ***
 
 # Guide to solving glitches and improving performance
