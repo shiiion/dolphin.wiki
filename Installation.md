@@ -7,6 +7,7 @@ If there are any errors or you would like to redownload PrimeHack, delete the `u
 
 To change your default ISO path, manually change `isopath` in the `updater.cfg`, or remove the path and the updater will re-prompt you.
 
+## Manual
 Alternatively, you can download PrimeHack directly from here:
 https://github.com/shiiion/Ishiiruka/releases
 
