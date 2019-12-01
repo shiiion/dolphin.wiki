@@ -16,6 +16,10 @@ https://github.com/shiiion/Ishiiruka/releases
 To run Metroid Prime: Trilogy, select the **Open** button, or add your ISO/WBFS to a Games folder, which you can create here:
 ![](https://i.imgur.com/u85viZu.png)
 
+## Ensure cheats is enabled
+Sometimes if you've ran Dolphin before, you may have `Enable Cheats` off. PrimeHack requires this setting to be on.
+![](https://i.imgur.com/KIs3DZ2.png)
+
 ### Where do I get an ISO?
 We cannot provide you with an ISO, as this is illegal. However you can follow this guide to dump your own version of the game: 
 https://dolphin-emu.org/docs/guides/ripping-games/
@@ -32,6 +36,10 @@ To select your Beams and Visors, you must press the respective bind in the contr
 
 Regular/wiimote controls are in the `General and Options` and `Extension` for Nunchuk.
 ![](https://i.imgur.com/Bg2XlQ3.png)
+
+## Unwanted Dolphin Defaults
+Dolphin has default IR settings that will mess with the crisp aiming of PrimeHack. Ensure they are disabled by hitting `Middle Click` on these boxes.
+![](https://i.imgur.com/BThydb6.png)
 
 # Prime 3 Motion Controls
 There's no perfect setup for this. However this setup does seem to be tolerable for passing the motion puzzles in Prime 3.
