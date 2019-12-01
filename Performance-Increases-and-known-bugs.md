@@ -4,6 +4,15 @@ Note: Some UI may look different, this is because this an updated page of the in
 These are the most common problem(s):
 * I cannot select my visor/beams! Please refer to [PrimeHack's settings to select your beam/visor buttons.](https://github.com/shiiion/Ishiiruka/wiki/Installation#primehack--fps-settings)
 
+## Unwanted Dolphin Defaults
+Some problems are related to dolphin's default settings. It's worth resetting your controls to default as this can sometimes solve problems and conflicts.
+![](https://i.imgur.com/bcWIkqv.png)
+
+
+## Ensure cheats is enabled
+PrimeHack requires Cheats to be enabled.
+![](https://i.imgur.com/KIs3DZ2.png)
+
 # Visual Glitches
 
 There isn't one perfect configuration for Dolphin, results vary based on hardware, software and drivers.
