@@ -38,8 +38,8 @@ Regular/wiimote controls are in the `General and Options` and `Extension` for Nu
 ![](https://i.imgur.com/Bg2XlQ3.png)
 
 ## Unwanted Dolphin Defaults
-Dolphin has default IR settings that will mess with the crisp aiming of PrimeHack. Ensure they are disabled by hitting `Middle Click` on these boxes.
-![](https://i.imgur.com/BThydb6.png)
+PrimeHack has default settings. If you've ran Dolphin before installing PrimeHack, you won't have them. Hit this button to restore them. Some Dolphin Default settings can cause issues with PrimeHack, such as the IR Point settings.
+![](https://i.imgur.com/bcWIkqv.png)
 
 # Prime 3 Motion Controls
 There's no perfect setup for this. However this setup does seem to be tolerable for passing the motion puzzles in Prime 3.
