@@ -42,6 +42,9 @@ Once again, people get different results on different hardware, but there are so
 
 ![](https://i.imgur.com/agHmDjI.png)
 
+## NVIDIA users
+You might find that you get better performance using PrimeHack [https://github.com/shiiion/Ishiiruka/wiki/Installation](Ishiiruka) and the Vulkan video backend.
+
 ## General tab
 * **Shader Compilation: Asynchronous**, this setting can reduce stuttering, particularly when loading new rooms.
 
