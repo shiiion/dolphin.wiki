@@ -46,9 +46,10 @@ Once again, people get different results on different hardware, but there are so
 You might find that you get better performance using PrimeHack [https://github.com/shiiion/Ishiiruka/wiki/Installation](Ishiiruka) and the Vulkan video backend.
 
 ## General tab
+* **Backend**, we recommend you use either Vulkan or Direct3D 12. We suggest you do not use OpenGL as this has been known to cause performance issues.
 * **Shader Compilation: Asynchronous**, this setting can reduce stuttering, particularly when loading new rooms.
 
-![](https://i.imgur.com/td2pU0O.png)
+![](https://i.imgur.com/ph7JflN.png)
 # Known Bugs
 This is a list of some bugs we're aware of and planning to fix. If there are any missing, please report them on the [PrimeHack Discord](https://discord.gg/tchQne2).
 * Problems scanning small objects, particular to MP3
