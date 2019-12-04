@@ -8,11 +8,6 @@ These are the most common problem(s):
 Some problems are related to dolphin's default settings. It's worth resetting your controls to default as this can sometimes solve problems and conflicts.
 ![](https://i.imgur.com/bcWIkqv.png)
 
-
-## Ensure cheats is enabled
-PrimeHack requires Cheats to be enabled.
-![](https://i.imgur.com/KIs3DZ2.png)
-
 # Visual Glitches
 
 There isn't one perfect configuration for Dolphin, results vary based on hardware, software and drivers.
