@@ -16,8 +16,9 @@ Here are some known problems and solutions:
 * Screen flickering, sometimes crashes and general visual glitches can often be solved by enabling GPU Sync, however this can cause a small performance hit:
 ![](https://i.imgur.com/i59iLRV.png)
 
-* Prime 2 Scan Visor not working: Disable EFB to Texture, as this breaks Prime 2's scan visor.
-![](https://i.imgur.com/3ZSeIBU.png)
+* Prime 2 Scan Visor not working: Disable EFB to Texture or use **Automatically Disable EFB To Texture while scanning in MP2 & MP3**
+
+![](https://i.imgur.com/bve71lo.png)
 
 Sometimes this setting is required to prevent crashes/glitches, so a work-around is binding a key to toggle EFB To Texture by going to `Options > HotKeys > Graphics`:
 ![](https://i.imgur.com/sE4YnEL.png)
@@ -30,9 +31,9 @@ Once again, people get different results on different hardware, but there are so
 
 ![](https://i.imgur.com/Kioll9J.png)
 
-* **Skip EFB Access from CPU**
+* **Automatically disable "EFB to Texture" while scanning in MP2 & MP3**
 
-![](https://i.imgur.com/NXJ4oBw.png)
+![](https://i.imgur.com/bve71lo.png)
 
 ## Enhancements tab
 
