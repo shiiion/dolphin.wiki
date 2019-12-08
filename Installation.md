@@ -32,7 +32,7 @@ https://dolphin-emu.org/docs/guides/ripping-games/
 To modify the PrimeHack settings, go to `Controllers > Emulated Wii Remote Configure > PrimeHack`
 
 ### Beams & Visors
-To select your Beams and Visors, you must press the respective bind in the controls below. For example, by default, Beam 1 is `1`, and Scan Visor is `LSHIFT + 1`
+To select your Beams and Visors, you must press the respective bind in the controls below. For example, by default, Beam 1 is `1`, and Scan Visor is `E + 1`
 
 Regular/wiimote controls are in the `General and Options` and `Extension` for Nunchuk.
 ![](https://i.imgur.com/Bg2XlQ3.png)
