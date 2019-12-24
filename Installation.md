@@ -9,7 +9,7 @@ To change your default ISO path, manually change `isopath` in the `updater.cfg`,
 
 ## Manual
 Alternatively, you can download PrimeHack directly from here:
-https://github.com/shiiion/Ishiiruka/releases
+https://github.com/shiiion/dolphin/releases
 
 ***
 ## Adding/Running [Metroid Prime: Trilogy](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime:_Trilogy)
