@@ -16,10 +16,6 @@ https://github.com/shiiion/Ishiiruka/releases
 To run Metroid Prime: Trilogy, select the **Open** button, or add your ISO/WBFS to a Games folder, which you can create here:
 ![](https://i.imgur.com/u85viZu.png)
 
-## Ensure cheats is enabled
-Sometimes if you've ran Dolphin before, you may have `Enable Cheats` off. PrimeHack requires this setting to be on.
-![](https://i.imgur.com/KIs3DZ2.png)
-
 ### Where do I get an ISO?
 We cannot provide you with an ISO, as this is illegal. However you can follow this guide to dump your own version of the game: 
 https://dolphin-emu.org/docs/guides/ripping-games/
