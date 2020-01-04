@@ -23,9 +23,6 @@ Here are some known problems and solutions:
 
 ![](https://i.imgur.com/bve71lo.png)
 
-Sometimes this setting is required to prevent crashes/glitches, so a work-around is binding a key to toggle EFB To Texture by going to `Options > HotKeys > Graphics`:
-![](https://i.imgur.com/sE4YnEL.png)
-
 # Performance Increases
 
 Once again, people get different results on different hardware, but there are some known speedups.
