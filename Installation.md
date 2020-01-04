@@ -42,5 +42,4 @@ There's no perfect setup for this. However this setup does seem to be tolerable 
 ![](https://i.imgur.com/3lXKed3.png)
 ***
 
-# Guide to solving glitches and improving performance
-[Performance Increases and Bug Fixes](https://github.com/shiiion/dolphin/wiki/Performance-Increases-and-known-bugs)
+# Next Page: [Performance Increases and Bug Fixes](https://github.com/shiiion/dolphin/wiki/Performance-Increases-and-known-bugs)
