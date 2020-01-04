@@ -20,7 +20,6 @@ Here are some known problems and solutions:
 ![](https://i.imgur.com/qALjOyZ.png)
 
 * Prime 2 Scan Visor not working: Disable EFB to Texture or use **Automatically Disable EFB To Texture while scanning in MP2 & MP3**
-
 ![](https://i.imgur.com/bve71lo.png)
 
 # Performance Increases
