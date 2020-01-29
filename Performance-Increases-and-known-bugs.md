@@ -49,7 +49,8 @@ Once again, people get different results on different hardware, but there are so
 ![](https://i.imgur.com/agHmDjI.png)
 
 ## NVIDIA users
-You might find that you get better performance using PrimeHack [https://github.com/shiiion/Ishiiruka/wiki/Installation](Ishiiruka) and the Vulkan video backend.
+You might find that you get better performance using PrimeHack [Ishiiruka](https://github.com/shiiion/Ishiiruka/wiki/Installation) and the Vulkan video backend.
+Note: This may be buggy.
 
 ## General tab
 * **Backend**, we recommend you use either Vulkan or Direct3D 12. We suggest you do not use OpenGL as this has been known to cause performance issues.
