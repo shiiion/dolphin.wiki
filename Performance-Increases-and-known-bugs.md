@@ -11,7 +11,7 @@ Some problems are related to dolphin's default settings. It's worth resetting yo
 # Visual Glitches
 
 There isn't one perfect configuration for Dolphin, results vary based on hardware, software and drivers.
-Here are some known problems and solutions:
+**Please ensure you aren't using savestates when trying to solve visual glitches.**
 
 ![](https://i.imgur.com/AmgSbpK.png)
 
