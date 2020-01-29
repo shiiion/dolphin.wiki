@@ -6,6 +6,7 @@ These are the most common problem(s):
 
 ## Unwanted Dolphin Defaults
 Some problems are related to dolphin's default settings. It's worth resetting your controls to default as this can sometimes solve problems and conflicts.
+
 ![](https://i.imgur.com/bcWIkqv.png)
 
 # Visual Glitches
@@ -13,11 +14,15 @@ Some problems are related to dolphin's default settings. It's worth resetting yo
 There isn't one perfect configuration for Dolphin, results vary based on hardware, software and drivers.
 Here are some known problems and solutions:
 
-* Screen flickering, sometimes crashes and general visual glitches can often be solved by enabling **Synchronize GPU Thread**, however this can cause a small performance hit:
-![](https://i.imgur.com/i59iLRV.png)
+![](https://i.imgur.com/AmgSbpK.png)
 
-* **Immediately Present XFB** can sometimes solve visual glitches, however like Sync GPU Thread, it can cause a small performance hit.
-![](https://i.imgur.com/qALjOyZ.png)
+* Screen flickering, sometimes crashes and general visual glitches can often be solved by enabling **Synchronize GPU Thread**, however this can cause a small performance hit:
+![](https://i.imgur.com/0Hct4Hq.png)
+
+* Disabling **Dual Core**
+This will decrease performance but is supposedly a very good fix to visual glitches. I recommend trying **Synchronize GPU** first.
+
+![](https://i.imgur.com/TM9kcI2.png)
 
 * Prime 2 Scan Visor not working: Disable EFB to Texture or use **Automatically Disable EFB To Texture while scanning in MP2 & MP3**
 ![](https://i.imgur.com/bve71lo.png)
