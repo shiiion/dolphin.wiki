@@ -1,4 +1,3 @@
-Note: Some UI may look different, this is because this an updated page of the information originally written for Ishiiruka. All information applies.
 # PrimeHack isn't working because of....
 
 These are the most common problem(s):
