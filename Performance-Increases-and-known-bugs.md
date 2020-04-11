@@ -44,7 +44,7 @@ Once again, people get different results on different hardware, but there are so
 
 **These settings depend on what your hardware can take and what kind of hardware you have, so to get the best settings for you, we recommend you try things.**
 
-* **Anti-Aliasing**, on some computers, this setting can really destroy performance. If you're having issues, try reducing it. (I personally disable it entirely and my game looks great). This also causes problems for people trying to enable RTX.
+* **Anti-Aliasing**, on some computers, this setting can really destroy performance. If you're having issues, try reducing it. (I personally disable it entirely and my game looks great). This also causes problems for people trying to access the depth buffer with reshade.
 
 ![](https://i.imgur.com/agHmDjI.png)
 
