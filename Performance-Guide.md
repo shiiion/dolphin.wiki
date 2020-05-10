@@ -32,9 +32,9 @@ You can go to the Game Properties by right clicking your game and selecting `Pro
 - **Synchronize GPU thread** causes a slowdown, but reduces visual glitches. Ideally you want this off.
 - **Speed up Disc Transfer Rate** makes doors open faster. Some people prefer this to be off for the authentic slow door opening experience.
 
-![OffDefaultOn](https://camo.githubusercontent.com/1d64db6628f21cf29de094ffafa5f78b4531e10e/68747470733a2f2f692e696d6775722e636f6d2f416d675362704b2e706e67)
-
 The other settings do not need to be on for `Metroid Prime: Trilogy`
+
+![OffDefaultOn](https://camo.githubusercontent.com/1d64db6628f21cf29de094ffafa5f78b4531e10e/68747470733a2f2f692e696d6775722e636f6d2f416d675362704b2e706e67)
 
 ![Properties](https://i.imgur.com/UeJQQ1E.png)
 
