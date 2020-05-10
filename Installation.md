@@ -1,3 +1,20 @@
+**PrimeHack is only for Metroid Prime: Trilogy**
+
+# Navigation
+- [Downloading](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
+  - [PrimeHack Updater](https://github.com/shiiion/dolphin/wiki/Installation#primehack-updater)
+    - [Using the Updater as a launcher (Optional)](https://github.com/shiiion/dolphin/wiki/Installation#using-the-updater-as-a-launcher-optional)
+  - [Downloading Manually](https://github.com/shiiion/dolphin/wiki/Installation#downloading-manually)
+  - [Ishiiruka](https://github.com/shiiion/dolphin/wiki/Installation#ishiiruka)
+    - [Setting the PrimeHack Updater to download Ishiiruka](https://github.com/shiiion/dolphin/wiki/Installation#setting-the-primehack-updater-to-download-ishiiruka)
+- [Settings](https://github.com/shiiion/dolphin/wiki/Installation#settings)
+  - [Adding your dump](https://github.com/shiiion/dolphin/wiki/Installation#adding-your-dump)
+  - [Changing PrimeHack Settings](https://github.com/shiiion/dolphin/wiki/Installation#changing-primehack-settings)
+  - [Beams and Visors](https://github.com/shiiion/dolphin/wiki/Installation#beams-and-visors)
+  - [PrimeHack Defaults (Important)](https://github.com/shiiion/dolphin/wiki/Installation#primehack-defaults-important)
+  - [Performance Guide](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
+  - [Glitches and Bugs](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs)
+
 # Downloading
 ## PrimeHack Updater
 The [PrimeHack Updater](https://github.com/SirMangler/PrimeHack-Updater/releases/latest) downloads PrimeHack automatically, and keeps it updated. You can use the updater as a launcher to go directly into the game or to just start Dolphin.
@@ -57,7 +74,7 @@ By *default*, you select **Scan Visor** by pressing `E + 1`, the same way you do
 ## PrimeHack Defaults (Important)
 PrimeHack has defaults designed to play all three Metroid games. This includes controls to change beams and visors, and motion controls in Prime 3. Dolphin's defaults can cause minor issues with PrimeHack.
 
-See the *default controls guide*
+See the *default controls guide (to be completed)*
 
 **We highly recommend you press this button to ensure these defaults are selected.**
 
