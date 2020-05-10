@@ -6,6 +6,7 @@ This guide was written by SirMangler. We're always looking to improve this knowl
 * [Installation Guide](https://github.com/shiiion/Dolphin/wiki/Installation)
 * [Performance Guide](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
 * [Glitches and Bugs](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs)
+* [Frequently Asked Questions](https://github.com/shiiion/dolphin/wiki/Frequently-Asked-Questions)
 
 # Discord
 Read the #welcome channel to enter.
