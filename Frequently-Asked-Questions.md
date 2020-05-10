@@ -1,0 +1,34 @@
+### Does this work with the GameCube versions of Metroid Prime?
+Currently we only support `Metroid Prime: Trilogy`.
+
+### How can I download PrimeHack?
+[See the downloading guide..](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
+
+### How do I change visors?
+[See beams and visors..](https://github.com/shiiion/dolphin/wiki/Installation#beams-and-visors)
+
+### Can I use a controller with PrimeHack?
+You sure can! You have select the **Controller** option in the PrimeHack tab.
+
+*Controller guide coming soon..*
+
+### Where can I get a Metroid Prime: Trilogy ISO?
+You must dump *Metroid Prime: Trilogy* yourself!
+
+See these two guides:
+
+https://wii.guide/dump-games.html
+
+https://dolphin-emu.org/docs/guides/ripping-games/
+
+### How do I get rid of the flickering logo (Visual Glitches)
+[See the glitches and bugs page..](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#visual-glitches)
+
+### Why does my game stutter?
+Emulation is tough and many things could cause it, [see the performance guide page..](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
+
+### Why does my audio sound bad?
+Usually audio problems are related to low performance. 
+Try changing your **Audio Backend** to **cubeb** in `Config > Audio`
+
+The lower the FPS, the slower your game runs. [See the performance guide page..](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
