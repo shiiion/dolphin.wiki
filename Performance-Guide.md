@@ -61,6 +61,7 @@ We recommend **Asynchronous (Ubershaders)**.
 
 - **Internal Resolution** the higher this is, the better the game looks and the more performance is used. If you're suffering from low framerate, lower this to **720p** or **native**.
 - **Anti-Aliasing** on some systems this can cause a serious performance drop. Setting this to **None** makes no major impact on graphics.
+- **Anisotropic Filtering** can make the game look better with very little hit on performance. Setting this to **16x** will cause no problems for most systems.
 - **Scaled EFB Copy** makes higher resolutions look better, this slightly increases the GPU load. Systems with a dedicated GPU will probably not notice any performance decrease.
 
 ![Enhancements](https://i.imgur.com/1SJ5H2z.png)
