@@ -13,6 +13,15 @@ Single Core performance is the most important for Dolphin. Dolphin can only emul
 
 [What is the best hardware for Dolphin?](https://dolphin-emu.org/docs/faq/#which-cpu-should-i-use)
 
+# Contents
+- [Game Properties](https://github.com/shiiion/dolphin/wiki/Performance-Guide#game-properties)
+- [Graphics](https://github.com/shiiion/dolphin/wiki/Performance-Guide#graphics)
+  - [General Tab](https://github.com/shiiion/dolphin/wiki/Performance-Guide#general)
+  - [Enhancements Tab](https://github.com/shiiion/dolphin/wiki/Performance-Guide#enhancements)
+  - [Hacks Tab](https://github.com/shiiion/dolphin/wiki/Performance-Guide#hacks)
+  - [Advanced Tab](https://github.com/shiiion/dolphin/wiki/Performance-Guide#advanced)
+  - [PrimeHack GFX](https://github.com/shiiion/dolphin/wiki/Performance-Guide#primehack-gfx)
+
 # Game Properties
 *If you do not see your game in the list, please refer to this.*
 
