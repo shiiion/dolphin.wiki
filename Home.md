@@ -7,6 +7,6 @@ This guide was written by SirMangler. We're always looking to improve this knowl
 ### Note: PrimeHack currently only works for Metroid Prime: Trilogy
 
 # Discord
-Read the **#welcome** channel to enter.
+Read the rules in the **#welcome** channel to enter.
 
 https://discord.gg/tchQne2
