@@ -4,7 +4,10 @@ This guide was written by SirMangler. We're always looking to improve this knowl
 
 # Contents
 * [Installation Guide](https://github.com/shiiion/Dolphin/wiki/Installation)
-* [Performance Increases and Bug Fixes ](https://github.com/shiiion/dolphin/wiki/Performance-Increases-and-known-bugs) 
+* [Performance Guide](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
+* [Glitches and Bugs](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs)
 
-## Discord
+# Discord
+Read the #welcome channel to enter.
+
 https://discord.gg/tchQne2
