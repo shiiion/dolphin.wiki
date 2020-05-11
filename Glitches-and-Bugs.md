@@ -1,8 +1,10 @@
 # Visual Glitches
-
-**Always fully restart your game each time you try to fix Visual Glitches. Savesates can cause many problems including visual, audio and gameplay errors.**
-
 There is no perfect setup, each setting behaves different depending on your hardware and combination of settings.
+
+### Savestates
+If you savestate while there is a glitch in your game, you will save the glitch to memory and it will be loaded again once you loadstate. Savesates can cause many problems including visual, audio and gameplay errors. 
+
+**You should always fully restart your game after applying these settings changes.**
 
 ## Game Properties
 *If you do not see your game in the list, please refer to this.*
