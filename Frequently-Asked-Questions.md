@@ -27,6 +27,9 @@ https://dolphin-emu.org/docs/guides/ripping-games/
 ### Why does my game stutter?
 Emulation is tough and many things could cause it, [see the performance guide page..](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
 
+### Why does the map screen lag so much?
+The map screen isn't optimised very well, all of the geometry of each room is loaded and rendered. Dolphin struggles to emulate it which unfortunately causes the framerate to tank. [See the performance guide page to improve your framerate.](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
+
 ### Why does my audio sound bad?
 Usually audio problems are related to low performance. 
 Try changing your **Audio Backend** to **cubeb** in `Config > Audio`
