@@ -35,3 +35,10 @@ Usually audio problems are related to low performance.
 Try changing your **Audio Backend** to **cubeb** in `Config > Audio`
 
 The lower the FPS, the slower your game runs. [See the performance guide page..](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
+
+### What platforms is PrimeHack on?
+We primarily support Windows. 
+
+PrimeHack also works on **Linux**. You must [build it yourself](https://wiki.dolphin-emu.org/index.php?title=Building_Dolphin_on_Linux#Step_1_-_Installing_the_Dependencies) or use an [**unofficial** build](https://build.opensuse.org/package/show/home:KAMiKAZOW:Emulators/primehack).
+
+Unfortunately there is no MacOS support or Android support. We are very open to any developers who would like to introduce support to more platforms.
