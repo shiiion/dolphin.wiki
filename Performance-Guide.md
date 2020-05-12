@@ -21,7 +21,7 @@ Single Core performance is the most important for Dolphin. Dolphin can only emul
   - [Hacks Tab](https://github.com/shiiion/dolphin/wiki/Performance-Guide#hacks)
   - [Advanced Tab](https://github.com/shiiion/dolphin/wiki/Performance-Guide#advanced)
   - [PrimeHack GFX](https://github.com/shiiion/dolphin/wiki/Performance-Guide#primehack-gfx)
-- [NVIDIA users](https://github.com/shiiion/dolphin/wiki/Performance-Guide/_edit#nvidia-users)
+- [NVIDIA users](https://github.com/shiiion/dolphin/wiki/Performance-Guide#nvidia-users)
 
 # Game Properties
 *If you do not see your game in the list, please refer to this.*
