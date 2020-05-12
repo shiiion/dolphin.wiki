@@ -15,6 +15,8 @@
 
 [Game Properties](https://github.com/shiiion/dolphin/wiki/Performance-Guide#game-properties)
 
+[Hacks Tab](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#hacks-tab)
+
 [Known PrimeHack Bugs](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#known-primehack-bugs)
 
 ### [Frequently Asked Questions](Frequently-Asked-Questions)
