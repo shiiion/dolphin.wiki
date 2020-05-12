@@ -1,5 +1,9 @@
 ### Does this work with the GameCube versions of Metroid Prime?
-Currently we only support `Metroid Prime: Trilogy`.
+These are the games we support currently:
+
+![Chart](https://i.imgur.com/MZ8YKmJ.png)
+
+\* We have no plans to work on the **New Play Control!** versions.
 
 ### Where can I download PrimeHack?
 [See the downloading guide..](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
