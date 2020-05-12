@@ -1,6 +1,8 @@
 # Foreword
 
-Emulation is typically quite intensive, its very hard to run perfectly, and Prime Trilogy is one of the more intensive games to emulate on Dolphin. 
+Emulation is typically quite intensive, its very hard to run perfectly, and Prime Trilogy is one of the more intensive games to emulate on Dolphin.
+
+Even after these steps your game may stutter from time to time. This usually gets better as you play the game, because even with **Compile Shaders Before Starting** enabled, Dolphin still compiles some shaders. 
 
 ### Ideal Hardware
 The ideal CPU for `Metroid Prime: Trilogy` has at least **3GHz** CPU clock speed.
