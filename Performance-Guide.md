@@ -3,7 +3,7 @@
 Emulation is typically quite intensive, its very hard to run perfectly, and Prime Trilogy is one of the more intensive games to emulate on Dolphin. 
 
 ### Ideal Hardware
-The ideal CPU for `Metroid Prime: Trilogy` has **3GHz** CPU clock speed.
+The ideal CPU for `Metroid Prime: Trilogy` has at least **3GHz** CPU clock speed.
 
 Your CPU should be an **Intel i5** or newer, or an **AMD Ryzen** or newer.
 
