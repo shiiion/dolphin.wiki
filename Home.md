@@ -10,3 +10,7 @@ This guide was written by SirMangler. We're always looking to improve this knowl
 Read the rules in the **#welcome** channel to enter.
 
 https://discord.gg/tchQne2
+
+# To-do Pages
+ - Controller Guide
+ - Default Controls Guide/Reference
