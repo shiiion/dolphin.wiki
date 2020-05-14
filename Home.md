@@ -6,7 +6,10 @@ This guide was written by SirMangler. We're always looking to improve this knowl
 
 ### Note: PrimeHack currently only works for Metroid Prime: Trilogy
 
-Pages needing to be done
+
+
+Pages needing to be done:
+
  - Controller Guide
  - Default Controls Guide/Reference
 
