@@ -46,3 +46,9 @@ We primarily support Windows.
 PrimeHack also works on **Linux**. You must [build it yourself](https://wiki.dolphin-emu.org/index.php?title=Building_Dolphin_on_Linux#Step_1_-_Installing_the_Dependencies) or use an [**unofficial** build](https://build.opensuse.org/package/show/home:KAMiKAZOW:Emulators/primehack).
 
 Unfortunately there is no MacOS support or Android support. We are very open to any developers who would like to introduce support to more platforms.
+
+### Can I set my sensitivity to be the same as Source games?
+
+Yes! Simply multiply your **source engine sensitivity** by `4.62`.
+
+For example, Team Fortress 2's default sensitivity `3.00` in PrimeHack is `3.00 * 4.62`, which is `13.86`.
