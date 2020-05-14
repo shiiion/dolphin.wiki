@@ -16,6 +16,13 @@
   - [Glitches and Bugs](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs)
 
 # Downloading
+## VCRUNTIME140_1.DLL
+![VCRUNTIME](https://i.imgur.com/FrWWuaG.png)
+
+PrimeHack needs [Microsoft Visual C++ Runtime Redistributable 2019 x64](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) to be installed.
+
+### [You can download it here.](https://aka.ms/vs/16/release/vc_redist.x64.exe)
+
 ## PrimeHack Updater
 The [PrimeHack Updater](https://github.com/SirMangler/PrimeHack-Updater/releases/latest) downloads PrimeHack automatically, and keeps it updated. You can use the updater as a launcher to go directly into the game or to just start Dolphin.
 
