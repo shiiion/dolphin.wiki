@@ -40,6 +40,12 @@ You are given three options.
 
    ![QuickLaunch](https://i.imgur.com/jX1KFgM.png)
 
+### Windows cannot access the specified device, path, or file..
+![Blocked](https://i.imgur.com/GN0GW0J.png)
+
+This is because Windows has decided to block the PrimeHack Updater because you downloaded it from the internet. 
+
+You must right click `PrimeHack.Updater.exe`, go to `Properties`, and select `Unblock`, at the bottom of the screen.
 
 ***
 ## Downloading Manually
