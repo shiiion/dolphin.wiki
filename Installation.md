@@ -4,6 +4,7 @@
 - [Downloading](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
   - [PrimeHack Updater](https://github.com/shiiion/dolphin/wiki/Installation#primehack-updater)
     - [Using the Updater as a launcher (Optional)](https://github.com/shiiion/dolphin/wiki/Installation#using-the-updater-as-a-launcher-optional)
+    - [Windows cannot access the specified device, path or file..](https://github.com/shiiion/dolphin/wiki/Installation#windows-cannot-access-the-specified-device-path-or-file)
   - [Downloading Manually](https://github.com/shiiion/dolphin/wiki/Installation#downloading-manually)
   - [Ishiiruka](https://github.com/shiiion/dolphin/wiki/Installation#ishiiruka)
     - [Setting the PrimeHack Updater to download Ishiiruka](https://github.com/shiiion/dolphin/wiki/Installation#setting-the-primehack-updater-to-download-ishiiruka)
