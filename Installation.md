@@ -54,8 +54,8 @@ You do not need to use the Updater, you can simply [download PrimeHack directly]
 
 ***
 
-## Ishiiruka
-PrimeHack is offered in an [Ishiiruka version](https://github.com/shiiion/ishiiruka/) as well as the regular version of PrimeHack. You can download this manually or alternatively use the PrimeHack Updater.
+## Ishiiruka (Optional)
+PrimeHack is offered in an [Ishiiruka version](https://github.com/shiiion/ishiiruka/) as well as the regular version of PrimeHack. The majority of users will want to use **regular** PrimeHack. You can download PrimeHack-Ishiiruka manually or alternatively use the PrimeHack Updater.
 
 ### Setting the PrimeHack Updater to download Ishiiruka
 You can make the PrimeHack Updater download Ishiiruka instead by editing `updater.cfg` and setting **mainbranch** to **False**
