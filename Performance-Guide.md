@@ -55,6 +55,8 @@ Shader Compilation is a common cause for stuttering, especially when entering ne
 
 We recommend **Asynchronous (Ubershaders)**.
 
+If you have a strong GPU, **Synchronous (Ubershaders)** can help even more with reducing stuttering at the cost of high GPU performance.
+
 **Compile Shaders Before Starting** compiles the shaders when you start the game, rather than as you play the game. Compiling shaders blocks the CPU thread, thus causing stutters and slowdowns. The first time you run the game can take between 2-10 minutes however the next time you launch the game will be much faster as it only needs to do this once.
 
 ![General](https://i.imgur.com/stOeFhG.png)
