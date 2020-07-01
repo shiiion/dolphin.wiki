@@ -21,14 +21,17 @@ You can go to the Game Properties by right clicking your game and selecting `Pro
 
 ![Hacks Tab](https://i.imgur.com/ht5474Y.png)
 
-## If this fails
+## If this fails (High Performance Stability)
 
-Try setting your **Video Backend** to **Direct3D11**. If that fails,
+Try setting **Deterministic Dual Core** to **Auto**
 
-In Game Properties:
-- **Synchronise GPU Thread** can solve some visual glitches but causes a slowdown.
+Enabling **Synchronise GPU Thread** may also solve some visual glitches but causes a significant performance loss.
 
-## If that also fails..
+![](https://i.imgur.com/E254I3B.png)
+
+If that does not help, try setting your **Video Backend** to **Direct3D11**. This backend is the best for stability while not entirely sacrificing performance.
+
+## If that also fails.. (Most Stability)
 Unfortunately you must choose the low performance route,
 
 In Game Properties:
