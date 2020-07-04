@@ -46,7 +46,7 @@ You are given three options.
 
 This is because Windows has decided to block the PrimeHack Updater because you downloaded it from the internet. 
 
-You must right click `PrimeHack.Updater.exe`, go to `Properties`, and select `Unblock`, at the bottom of the screen.
+You must right click `PrimeHack.Updater.exe`, go to `Properties`, and select `Unblock`, at the bottom of the screen. The same problem may occur for `Dolphin.exe`.
 
 ***
 ## Downloading Manually
