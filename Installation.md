@@ -33,7 +33,7 @@ To use the updater, place `PrimeHack.Updater.exe` into a folder and run it.
 
 ### Using the Updater as a launcher (Optional)
 
-You can set the launcher to boot directly into `Metroid Prime: Trilogy` by setting a QuickLaunch path.
+You can set the launcher to boot directly into `Metroid Prime: Trilogy` or `Metroid Prime` by setting a QuickLaunch path.
 You are given three options.
  - **Yes** will make the Updater boot directly into your selected ISO
  - **Never** will only start Dolphin and will not ask again.
