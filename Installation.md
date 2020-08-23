@@ -1,4 +1,4 @@
-**PrimeHack is only for Metroid Prime: Trilogy**
+**PrimeHack is only for Metroid Prime: Trilogy and Metroid Prime 1 (GameCube)**
 
 # Navigation
 - [Downloading](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
