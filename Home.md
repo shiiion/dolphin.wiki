@@ -4,7 +4,7 @@ This is the guide to using PrimeHack and getting the best experience out of [Met
 
 This guide was written by SirMangler. We're always looking to improve this knowledge-base. 
 
-### Note: PrimeHack currently only works for Metroid Prime: Trilogy and Metroid Prime 1 (GameCube)
+### Note: PrimeHack currently only works for Metroid Prime: Trilogy and Metroid Prime 1 (GameCube v1.00)
 
 
 
