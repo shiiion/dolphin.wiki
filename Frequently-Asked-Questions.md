@@ -1,9 +1,7 @@
 ### Does this work with the GameCube versions of Metroid Prime?
 These are the games we support currently:
 
-![Chart](https://i.imgur.com/DQGcqzL.png)
-
-\* The only officially supported GameCube version of MP1 is v1.00 (Revision 0)
+![Chart](https://i.imgur.com/6O4qEhJ.png)
 
 \* We have no plans to work on the **New Play Control!** versions.
 
