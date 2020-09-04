@@ -1,7 +1,7 @@
 **PrimeHack is only for Metroid Prime: Trilogy and Metroid Prime 1 (GameCube)**
 
 # Navigation
-- [Downloading](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
+- [Downloading (Windows)](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
   - [PrimeHack Updater](https://github.com/shiiion/dolphin/wiki/Installation#primehack-updater)
     - [Using the Updater as a launcher (Optional)](https://github.com/shiiion/dolphin/wiki/Installation#using-the-updater-as-a-launcher-optional)
     - [Windows cannot access the specified device, path or file..](https://github.com/shiiion/dolphin/wiki/Installation#windows-cannot-access-the-specified-device-path-or-file)
@@ -16,7 +16,7 @@
   - [Performance Guide](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
   - [Glitches and Bugs](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs)
 
-# Downloading
+# Downloading (Windows)
 ## VCRUNTIME140_1.DLL
 ![VCRUNTIME](https://i.imgur.com/FrWWuaG.png)
 
