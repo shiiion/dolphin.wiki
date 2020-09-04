@@ -7,7 +7,7 @@ If you savestate while there is a glitch in your game, you will save the glitch 
 **You should always fully restart your game after applying these settings changes.**
 
 ## Game Properties
-*If you do not see your game in the list, please refer to this.*
+[*If you do not see your game in your Dolphin window, please refer to this.*](https://github.com/shiiion/dolphin/wiki/Installation#adding-your-dump)
 
 You can go to the Game Properties by right clicking your game and selecting `Properties`.
 - **Enable Dual Core** should be on.
