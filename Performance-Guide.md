@@ -81,11 +81,11 @@ If you have high-end strong GPU, **Synchronous (Ubershaders)** can help even mor
 
 ## Advanced
 
-- **Backend Multithreading** makes Vulkan run faster.
+- **Backend Multithreading** gives a small performance increase for *Vulkan*.
 
 ## PrimeHack GFX
 
-- **Auto Toggle EFB copies to Texture** disables `Store EFB Copies to Texture Only` while the scan visor is active in Prime 2 and Prime 3
+- **Auto Toggle EFB copies to Texture** disables `Store EFB Copies to Texture Only` while the scan visor is active in Prime 2 and Prime 3.
 
 # NVIDIA users
 It is rare but on some occasions users find they get better performance on [Ishiiruka](https://github.com/shiiion/Ishiiruka/) using the **Vulkan** video backend, however this is a much older version of Dolphin and can be quite buggy.
