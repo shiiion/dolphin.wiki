@@ -88,5 +88,5 @@ If you have high-end strong GPU, **Synchronous (Ubershaders)** can help even mor
 - **Auto Toggle EFB copies to Texture** disables `Store EFB Copies to Texture Only` while the scan visor is active in Prime 2 and Prime 3.
 
 # NVIDIA users
-It is rare but on some occasions users find they get better performance on [Ishiiruka](https://github.com/shiiion/Ishiiruka/) using the **Vulkan** video backend, however this is based off of a much older version of Dolphin and can be quite buggy. This might not apply after the release of 1.0.0, but it's worth a try as a *last resort* anyway.
+It is rare but on some occasions users find they get better performance on [Ishiiruka](https://github.com/shiiion/Ishiiruka/) using the **Vulkan** video backend, however this is a much older version of Dolphin and can be quite buggy.
 I suggest you try this if you find the regular version of PrimeHack having very poor performance.
