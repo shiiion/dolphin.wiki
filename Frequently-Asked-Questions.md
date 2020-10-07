@@ -34,6 +34,11 @@ Emulation is tough and many things could cause it, [see the performance guide pa
 ### Why does the map screen lag so much?
 The map screen isn't optimised very well, all of the geometry of each room is loaded and rendered. Dolphin struggles to emulate it which unfortunately causes the framerate to tank. [See the performance guide page to improve your framerate.](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
 
+### Can I change my Field Of View?
+Yes you can! The FOV option is currently in the [Controller Configure Window](https://github.com/shiiion/dolphin/wiki/Installation#changing-primehack-settings) under `Controllers > Wiimote Configure > PrimeHack`
+
+It has been placed there because the setting predates the PrimeHack GFX window in Graphics. We intend on moving it in the next update.
+
 ### Why does my audio sound bad?
 Usually audio problems are related to low performance. 
 Try changing your **Audio Backend** to **cubeb** in `Config > Audio`
