@@ -73,7 +73,7 @@ If you have high-end strong GPU, **Synchronous (Ubershaders)** can help even mor
 
 ## Hacks
 
-- **Store EFB Copies to Texture Only** increases performance in some areas and reduces the performance drop from various events like entering water. Without *Auto Toggle EFB* enabled this will break Scan Visor in Prime 2 and Prime 3. *Auto Toggle EFB* will not fix the water splash on the visor.
+- **Store EFB Copies to Texture Only** increases performance in some areas and reduces the performance drop from various events like entering water. Without *Auto Toggle EFB* enabled this will break Scan Visor in Prime 2 and Prime 3.
 - **Ignore Format Changes** gives a slight performance increase.
 - **Fast Depth Calculation** gives a performance increase on some hardware.
 
