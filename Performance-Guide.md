@@ -26,7 +26,7 @@ Single Core performance is the most important for Dolphin. Dolphin can only emul
 - [NVIDIA users](https://github.com/shiiion/dolphin/wiki/Performance-Guide#nvidia-users)
 
 # Game Properties
-*If you do not see your game in the list, please refer to this.*
+[*If you do not see your game in the list, please refer to this.*](https://github.com/shiiion/dolphin/wiki/Installation#adding-your-dump)
 
 You can go to the Game Properties by right clicking your game and selecting `Properties`. 
 
