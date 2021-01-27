@@ -26,7 +26,7 @@ You can go to the Game Properties by right clicking your game and selecting `Pro
 
 Try setting **Deterministic Dual Core** to **Auto**
 
-Enabling **Synchronise GPU Thread** may also solve some visual glitches but causes a significant performance loss.
+Enabling **Synchronise GPU Thread** can solve glitches such as the "black bar" glitch but causes a moderate performance loss.
 
 ![](https://i.imgur.com/bbqufrP.png)
 
