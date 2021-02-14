@@ -57,3 +57,12 @@ Unfortunately there is no MacOS support or Android support. We are very open to 
 Yes! Simply multiply your **source engine sensitivity** by `4.62`.
 
 For example, Team Fortress 2's default sensitivity `3.00` in PrimeHack is `3.00 * 4.62`, which is `13.86`.
+
+
+### Why does the game appear 'stuttery' or slow when moving the camera
+
+Firstly, you should [see the performance guide page](https://github.com/shiiion/dolphin/wiki/Performance-Guide). Input is based on frame-rate, so low frame-rates will have more latency and generally more stutters.
+
+The faster the camera moves, the poorer and less smooth camera movement will become. This is primarily visible with mouse movement, as mouse users generally use much higher sensitivities than controller users. Likewise for native wiimote controls, as the turning speed is **locked**. 
+
+The only theoretical solution we have right now is to increase the FPS cap from 60, but this is a large challenge with many problems already.
