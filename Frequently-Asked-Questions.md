@@ -1,7 +1,7 @@
 ### Does this work with the GameCube versions of Metroid Prime?
 These are the games we support currently:
 
-![Chart](https://i.imgur.com/6O4qEhJ.png)
+![Chart](https://cdn.discordapp.com/attachments/562547891512672266/790401174833463306/unknown.png)
 
 \* We have no plans to work on the **New Play Control!** versions.
 
