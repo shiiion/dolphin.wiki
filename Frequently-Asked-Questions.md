@@ -1,4 +1,4 @@
-### Does this work with the GameCube versions of Metroid Prime?
+### What versions of Metroid Prime are supported?
 These are the games we support currently:
 
 ![Chart](https://cdn.discordapp.com/attachments/562547891512672266/790401174833463306/unknown.png)
