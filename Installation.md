@@ -1,4 +1,4 @@
-**PrimeHack is only for Metroid Prime: Trilogy and Metroid Prime 1 (GameCube v1.00)**
+_[See here for a full list of supported games!](https://github.com/shiiion/dolphin/wiki/Frequently-Asked-Questions#does-this-work-with-the-gamecube-versions-of-metroid-prime)_
 
 # Navigation
 - [Downloading (Windows)](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
