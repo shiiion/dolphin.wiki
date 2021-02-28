@@ -3,8 +3,6 @@ These are the games we support currently:
 
 ![Chart](https://i.imgur.com/tEEzvCC.png)
 
-\* We have no plans to work on the **New Play Control!** versions.
-
 ### Where can I download PrimeHack?
 [See the downloading guide..](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
 
