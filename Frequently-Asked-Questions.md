@@ -1,7 +1,7 @@
 ### What versions of Metroid Prime are supported?
 These are the games we support currently:
 
-![Chart](https://i.imgur.com/3WgKeRf.png)
+![Chart](https://i.imgur.com/tEEzvCC.png)
 
 \* We have no plans to work on the **New Play Control!** versions.
 
