@@ -19,7 +19,7 @@ You can go to the Game Properties by right clicking your game and selecting `Pro
 
 ## Hacks Tab
 - **Store XFB Copies to Texture Only** ensure this is enabled.
-- **Immediately Present XFB** should be disabled.
+- **Immediately Present XFB** can sometimes solve the flickering logo glitch, however this is not recommended as it is not a consistent fix and often introduces a large black bar on the bottom or top of the screen. This bar can flicker as badly as the logo glitch. 
 
 ![Hacks Tab](https://i.imgur.com/ht5474Y.png)
 
@@ -29,6 +29,8 @@ You can go to the Game Properties by right clicking your game and selecting `Pro
 Try setting **Deterministic Dual Core** to **Auto**
 
 Enabling **Synchronise GPU Thread** can solve glitches such as the "black bar" glitch but causes a moderate performance loss.
+
+*Alternatively* you may try disabling `Dual Core`. This solves a lot of crashes and visual gliches, however enabling `Dual Core` is one of the best settings [for improving performance.](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
 
 ![](https://i.imgur.com/bbqufrP.png)
 
