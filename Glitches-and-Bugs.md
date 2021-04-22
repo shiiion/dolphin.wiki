@@ -13,9 +13,9 @@ You can go to the Game Properties by right clicking your game and selecting `Pro
 - **Enable Dual Core** should be on.
 - **Synchronize GPU thread** should be off.
 
-![OffDefaultOn](https://camo.githubusercontent.com/1d64db6628f21cf29de094ffafa5f78b4531e10e/68747470733a2f2f692e696d6775722e636f6d2f416d675362704b2e706e67)
+![OffDefaultOn](https://i.imgur.com/Q9iU6AL.png)
 
-![Game Properties](https://i.imgur.com/gbHIV7C.png)
+![Game Properties](https://i.imgur.com/bcANRKK.png)
 
 ## Hacks Tab
 - **Store XFB Copies to Texture Only** ensure this is enabled.
