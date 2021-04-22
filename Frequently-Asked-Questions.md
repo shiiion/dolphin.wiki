@@ -1,7 +1,7 @@
 ### What versions of Metroid Prime are supported?
 These are the games we support currently:
 
-![Chart](https://i.imgur.com/tEEzvCC.png)
+![Chart](https://i.imgur.com/3ofEnEA.png)
 
 ### Where can I download PrimeHack?
 [See the downloading guide..](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
@@ -10,12 +10,12 @@ These are the games we support currently:
 [See beams and visors..](https://github.com/shiiion/dolphin/wiki/Installation#beams-and-visors)
 
 ### Can I use a controller with PrimeHack?
-You sure can! You have select the **Controller** option in the PrimeHack tab.
+You sure can! You have select the **Controller** option in the wiimote configure window and bind the camera options to your stick of choice.
 
 *Controller guide coming soon..*
 
-### Where can I get a Metroid Prime: Trilogy ISO?
-You must dump *Metroid Prime: Trilogy* yourself!
+### Where can I get a Metroid Prime: Trilogy / Metroid Prime ISO?
+You must dump your own game yourself!
 
 See these two guides:
 
@@ -33,9 +33,7 @@ Emulation is tough and many things could cause it, [see the performance guide pa
 The map screen isn't optimised very well, all of the geometry of each room is loaded and rendered. Dolphin struggles to emulate it which unfortunately causes the framerate to tank. [See the performance guide page to improve your framerate.](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
 
 ### Can I change my Field Of View?
-Yes you can! The FOV option is currently in the [Controller Configure Window](https://github.com/shiiion/dolphin/wiki/Installation#changing-primehack-settings) under `Controllers > Wiimote Configure > PrimeHack`
-
-It has been placed there because the setting predates the PrimeHack GFX window in Graphics. We intend on moving it in the next update.
+Yes you can! The FOV option is under `Graphics > PrimeHack GFX > Field of View`
 
 ### Why does my audio sound bad?
 Usually audio problems are related to low performance. 
