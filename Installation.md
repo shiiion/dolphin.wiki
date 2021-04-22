@@ -59,12 +59,8 @@ You do not need to use the Updater, you can simply [download PrimeHack directly]
 ***
 
 ## Ishiiruka (Optional)
-PrimeHack is offered in an [Ishiiruka version](https://github.com/shiiion/ishiiruka/) as well as the regular version of PrimeHack. The majority of users will want to use **regular** PrimeHack. You can download PrimeHack-Ishiiruka manually or alternatively use the PrimeHack Updater.
-
-### Setting the PrimeHack Updater to download Ishiiruka
-You can make the PrimeHack Updater download Ishiiruka instead by editing `updater.cfg` and setting **mainbranch** to **False**
-
-![UpdaterIshiiruka](https://i.imgur.com/J8oXLx8.png)
+If you haven't heard of Ishiiruka, there's a very strong chance you should be using the regular build. Ishiiruka is useful to some but based on a much older build of Dolphin. 
+[Click here for more information on PrimeHack-Ishiiruka and setting the updater to download it instead..](https://github.com/shiiion/dolphin/wiki/Ishiiruka---PrimeHack#ishiiruka)
 
 # Settings
 
