@@ -33,13 +33,17 @@ To use the updater, place `PrimeHack.Updater.exe` into a folder and run it.
 
 ### Using the Updater as a launcher (Optional)
 
-You can set the launcher to boot directly into `Metroid Prime: Trilogy` or `Metroid Prime` by setting a QuickLaunch path.
+You can set the launcher to boot directly into your game by setting a QuickLaunch path.
 You are given three options.
  - **Yes** will make the Updater boot directly into your selected ISO
  - **Never** will only start Dolphin and will not ask again.
- - **Ask Later** will show this screen the next time you start the Updater.  
+ - **Ask Later** will show this screen the next time you start the Updater.
 
-   ![QuickLaunch](https://i.imgur.com/jX1KFgM.png)
+The `Run Game Immersively` option will open the game like a **native** PC game, with the Dolphin window hidden. This is strongly recommended alongside borderless fullscreen, which can be set in the Graphics window inside PrimeHack.
+
+The `Portable Mode` option will automatically create a `portable.txt` file which triggers PrimeHack to isolate it's settings and saves inside your install folder under a new `User` folder. Be careful not to use this option in a **UAC** folder such as **Program Files** as it will be unable to save without administrator permissions.
+
+   ![QuickLaunch](https://i.imgur.com/sH5zUL9.png)
 
 ### Windows cannot access the specified device, path, or file..
 ![Blocked](https://i.imgur.com/GN0GW0J.png)
@@ -65,28 +69,28 @@ You can make the PrimeHack Updater download Ishiiruka instead by editing `update
 # Settings
 
 ## Adding your dump
-If you haven't setup Dolphin before, you'll see a grey screen asking you to set a game directory. You can double click this window and select the folder containing your [dump of Metroid Prime: Trilogy](https://dolphin-emu.org/docs/guides/ripping-games/). 
+If you haven't setup Dolphin before, you'll see a grey screen asking you to set a game directory. You can double click this window and select the folder containing your [dump of Metroid Prime 1-3/Trilogy](https://dolphin-emu.org/docs/guides/ripping-games/). 
 Alternatively you can navigate to `Config > Paths` and select **Add...**
+
+[See here for a list of games compatible with PrimeHack..](https://github.com/shiiion/dolphin/wiki/Frequently-Asked-Questions#what-versions-of-metroid-prime-are-supported)
 
 ![DolphinFront](https://i.imgur.com/3E4KG0x.png)
 
 ## Changing PrimeHack Settings
-You can change your PrimeHack controls and settings by going to `Controllers > Wii Remote 1 Configure > PrimeHack`
+You can change your PrimeHack controls and camera options by going to `Controllers > Wii Remote 1 Configure > PrimeHack`
 
-**Camera Sensitivity** is your regular aiming sensitivity.
-**Cursor Sensitivity** is the mouse sensitivity in menus.
-
-![PrimeHackTab](https://i.imgur.com/umJhNPr.png)
+![PrimeHackTab](https://i.imgur.com/mjoLvXx.png)
 
 ## Beams and Visors
-The reticle is locked, meaning the original beams and visor menus are unusable, so PrimeHack disabled them. In order to select beams or visors, you must press an associated bind or use the `Next`/`Previous` binds to scroll through them.
+By default in order to select beams or visors, you must press an associated bind or use the `Next`/`Previous` binds to scroll through them.
+You can also re-enable the visor or beam menus and use the cursor to select your beam or visor. These controls can be used in combination, an example setup would be to set beams to 1-4 and scroll wheel, and select visors by holding `E` and using the cursor. 
 
 By *default*, you select **Scan Visor** by pressing `E + 1`, the same way you do `Ctrl + C` to copy. To select **Power Beam**, you simply press `1`. 
 
-![BeamsVisors](https://i.imgur.com/cITt2gb.png)
+![BeamsVisors](https://i.imgur.com/jNaHlv2.png)
 
 ## PrimeHack Defaults (Important)
-PrimeHack has defaults designed to play all three Metroid games. This includes controls to change beams and visors, and motion controls in Prime 3. Dolphin's defaults can cause minor issues with PrimeHack.
+PrimeHack has defaults designed to play all three Metroid games. This includes controls to change beams and visors, and motion controls in Prime 3. We highly recommend you use our defaults as a base profile when making a new one.
 
 See the *default controls guide (to be completed)*
 
