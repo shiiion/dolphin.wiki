@@ -5,7 +5,7 @@ Emulation is typically quite intensive, its very hard to run perfectly, and Prim
 Even after these steps your game may stutter from time to time. This usually gets better as you play the game, because even with [Compile Shaders Before Starting](https://github.com/shiiion/dolphin/wiki/Performance-Guide#shader-compilation) enabled, Dolphin still does some shader work. 
 
 ### Ideal Hardware
-The ideal CPU for `Metroid Prime: Trilogy` has at least **3GHz** CPU clock speed.
+The ideal CPU for `Metroid Prime: Trilogy` should reach **3GHz** CPU clock speed or higher.
 
 Your CPU should be an **Intel i5** or newer, or an **AMD Ryzen** or newer.
 
@@ -37,9 +37,9 @@ You can go to the Game Properties by right clicking your game and selecting `Pro
 
 The other settings do not need to be on for `Metroid Prime: Trilogy`
 
-![OffDefaultOn](https://camo.githubusercontent.com/1d64db6628f21cf29de094ffafa5f78b4531e10e/68747470733a2f2f692e696d6775722e636f6d2f416d675362704b2e706e67)
+![OffDefaultOn](https://i.imgur.com/Q9iU6AL.png)
 
-![Properties](https://i.imgur.com/rujogHS.png)
+![Properties](https://i.imgur.com/nvEDdpT.png)
 
 # Graphics
 ## General
@@ -61,7 +61,7 @@ If you have high-end strong GPU, **Synchronous (Ubershaders)** can help even mor
 
 **Compile Shaders Before Starting** compiles the shaders when you start the game, rather than as you play the game. Compiling shaders blocks the CPU thread, thus causing stutters and slowdowns. The first time you run the game can take between 2-10 minutes however the next time you launch the game will be much faster as it only needs to do this once.
 
-![General](https://i.imgur.com/stOeFhG.png)
+![General](https://i.imgur.com/36mMSUh.png)
 
 ## Enhancements
 
@@ -70,7 +70,7 @@ If you have high-end strong GPU, **Synchronous (Ubershaders)** can help even mor
 - **Anisotropic Filtering** can make the game look better with very little hit on performance. Setting this to **16x** will cause no problems for most systems.
 - **Scaled EFB Copy** makes higher resolutions look better, this slightly increases the GPU load. Systems with a dedicated GPU will probably not notice any performance decrease.
 
-![Enhancements](https://i.imgur.com/1SJ5H2z.png)
+![Enhancements](https://i.imgur.com/GZfIY4D.png)
 
 ## Hacks
 
@@ -78,7 +78,7 @@ If you have high-end strong GPU, **Synchronous (Ubershaders)** can help even mor
 - **Ignore Format Changes** gives a slight performance increase.
 - **Fast Depth Calculation** gives a performance increase on some hardware.
 
-![Hacks](https://i.imgur.com/tyrGAO4.png)
+![Hacks](https://i.imgur.com/dKufmAR.png)
 
 ## Advanced
 
