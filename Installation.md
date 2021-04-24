@@ -92,7 +92,7 @@ See the *default controls guide (to be completed)*
 
 **We highly recommend you press this button to ensure these defaults are selected.**
 
-![Defaults](https://i.imgur.com/aPh5Xxs.png)
+![Defaults](https://i.imgur.com/VqIKxvm.png)
 
 ## Setting up a Controller
 *To be completed*
