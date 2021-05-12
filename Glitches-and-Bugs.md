@@ -38,7 +38,7 @@ Enabling **Synchronise GPU Thread** can solve glitches such as the "black bar" g
 
 If that does not help, try setting your **Video Backend** to **Direct3D11**. This backend is the best for stability while not entirely sacrificing performance.
 
-## If that also fails.. (Most Stability)
+## If that also fails.. (Full Stability)
 Unfortunately you must choose the low performance route,
 
 In [Game Properties](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#game-properties):
