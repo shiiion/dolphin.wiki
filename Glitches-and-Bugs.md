@@ -1,5 +1,5 @@
 # Visual Glitches
-There is no perfect setup, each setting behaves different depending on your hardware and combination of settings.
+There is no perfect setup, each setting behaves different depending on your hardware and combination of settings. This wiki page is written to prioritise **performance** first. The suggested settings do not guarantee a solution, but work with most hardware and maintain the best framerate possible.
 
 ### Savestates
 If you savestate while there is a glitch in your game, you will save the glitch and it will be loaded into memory again once you loadstate. Savesates can cause many problems including visual, audio and gameplay errors. 
