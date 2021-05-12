@@ -41,7 +41,7 @@ If that does not help, try setting your **Video Backend** to **Direct3D11**. Thi
 ## If that also fails.. (Most Stability)
 Unfortunately you must choose the low performance route,
 
-In Game Properties:
+In [Game Properties](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#game-properties):
 - Disable **Enable Dual Core**
 - Enable **Synchronise GPU Thread**
 
