@@ -32,7 +32,7 @@ You can go to the Game Properties by right clicking your game and selecting `Pro
 
 - **Enable Dual Core** allows for much better performance. This allows Dolphin to use 2 CPU cores, but can cause visual glitches. Ideally you want this on.
 - **Synchronize GPU thread** causes a slowdown, but reduces visual glitches. Ideally you want this off.
-- **Speed up Disc Transfer Rate** makes doors open faster. Some people prefer this to be off for the authentic slow door opening experience.
+- **Speed up Disc Transfer Rate** makes doors open faster. May cause stutters when loading new rooms. This can be fixed by increasing the Emulated CPU clock speed to 150%, but it requires slightly stronger hardware. Some people prefer this to be off for the authentic slow door opening experience. 
 - **DSP HLE (fast)** overrides the audio engine (found in `Config` **>** `Audio`). HLE can give a significant performance increase but may be less stable than LLE.
 
 The other settings do not need to be on for `Metroid Prime: Trilogy`
