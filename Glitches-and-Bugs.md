@@ -45,6 +45,9 @@ In Game Properties:
 - Disable **Enable Dual Core**
 - Enable **Synchronise GPU Thread**
 
+In [Graphics > Hacks](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#hacks-tab):
+- Disable `Immediately Present XFB`
+
 This isn't very good for performance, but this is the strongest way to prevent Visual Glitches. You may need to reset your Dolphin settings as some other unknown setting has broken your game. If this also fails, [please ask in the Discord support channel](https://discord.gg/tchQne2) and let us know everything has failed. 
 
 **If your game still has visual glitches after these steps, it's possible your dump is corrupted or damaged.**
