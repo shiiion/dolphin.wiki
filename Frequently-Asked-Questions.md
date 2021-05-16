@@ -39,6 +39,8 @@ Yes you can! The FOV option is under `Graphics > PrimeHack GFX > Field of View`
 Usually audio problems are related to low performance. 
 Try changing your **Audio Backend** to **cubeb** in `Config > Audio`
 
+You may also want to try `DSP LLE Recompiler` in the same config, however this is more performance intensive than **HLE**. Note you must have the game closed to change this option.
+
 The lower the FPS, the slower your game runs. [See the performance guide page..](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
 
 ### What platforms is PrimeHack on?
