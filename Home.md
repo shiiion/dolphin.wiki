@@ -10,6 +10,4 @@ Pages needing to be done:
  - Default Controls Guide/Reference
 
 # Discord
-Read the rules in the **#welcome** channel to enter.
-
 https://discord.gg/tchQne2
