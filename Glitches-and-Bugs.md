@@ -6,6 +6,13 @@ If you savestate while there is a glitch in your game, you will save the glitch 
 
 **You should always fully restart your game after applying these settings changes.**
 
+## Why do visual glitches occur? (Aka Desyncs)
+The number one biggest cause of visual glitches is `Dual Core` mode, which creates a secondary thread for the graphics. This option is inherently a hack, but it is quite good for performance. Visual glitches usually occur when the game needs access to certain values (related to EFB, XFB, etc) but they are not ready yet. This can be solved by synchronising the GPU thread with the CPU thread (aka `Synchronise GPU Thread`), however this causes a performance hit making the game run nearly as slowly as Single Core mode. Alternatively, you can completely disable `Dual Core`, [and follow the other options in the performance guide.](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
+
+The frequency of de-syncs massively depends on hardware and settings. Hardware closer to the higher end can often evade the desyncs, and use the most optimal settings. See the next section for that setup.
+
+# Most Optimal Setup
+
 ## Game Properties
 [*How do I add my game so that I can go to Game Properties?*](https://github.com/shiiion/dolphin/wiki/Installation#adding-your-dump)
 
@@ -23,35 +30,34 @@ You can go to the Game Properties by right clicking your game and selecting `Pro
 
 ![Hacks Tab](https://i.imgur.com/ht5474Y.png)
 
-## If this fails (High Performance Stability)
+# Stable Performance Setup
 ### Game Properties
 
-Try setting **Deterministic Dual Core** to **Auto**
+Enabling **Synchronise GPU Thread** can solve most glitches such as the "black bar" glitch with XFB and the purple logo flicker but causes a moderate performance loss.
 
-Enabling **Synchronise GPU Thread** can solve glitches such as the "black bar" glitch but causes a moderate performance loss.
+Enabling **HLE (fast)** can give a decent performance increase, but note some people have reported poorer audio with this option.
 
-*Alternatively* you may try disabling `Dual Core`. This solves a lot of crashes and visual gliches, however enabling `Dual Core` is one of the best settings [for improving performance.](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
+[To try counteract the performance hit of Synchronise GPU Thread, see our performance guide..](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
 
-![](https://i.imgur.com/bbqufrP.png)
+![](https://i.imgur.com/D090h3M.png)
 
 ## Graphics
 
-If that does not help, try setting your **Video Backend** to **Direct3D11**. This backend is the best for stability while not entirely sacrificing performance.
+Many people, especially with weaker hardware will benefit from setting their **Video Backend** to **Direct3D11**. This backend is the best for stability while not entirely sacrificing performance. This option can be found in `Graphics` > `General`.
 
-## If that also fails.. (Full Stability)
-Unfortunately you must choose the low performance route,
+# Complete Stability Setup
+Unfortunately this setup is much heavier on performance.
 
 In [Game Properties](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#game-properties):
 - Disable **Enable Dual Core**
-- Enable **Synchronise GPU Thread**
 
 In [Graphics > Hacks](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#hacks-tab):
-- Disable `Immediately Present XFB`
+- Disable **Immediately Present XFB**
 
 This isn't very good for performance, but this is the strongest way to prevent Visual Glitches. You may need to reset your Dolphin settings as some other unknown setting has broken your game. If this also fails, [please ask in the Discord support channel](https://discord.gg/tchQne2) and let us know everything has failed. 
 
 **If your game still has visual glitches after these steps, it's possible your dump is corrupted or damaged.**
 
-# Known PrimeHack Bugs
+# Known Related PrimeHack Bugs
  - Problems scanning small objects in Prime 3.
- - Rendering Issues at high FOVs
+ - Rendering Issues at high FOVs (above 94)
