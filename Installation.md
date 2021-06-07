@@ -73,7 +73,7 @@ Alternatively you can navigate to `Config > Paths` and select **Add...**
 ![DolphinFront](https://i.imgur.com/3E4KG0x.png)
 
 ## Changing PrimeHack Settings
-You can change your PrimeHack controls and camera options by going to `Controllers > Wii Remote 1 Configure > PrimeHack`
+You can change your PrimeHack controls and camera options by going to `Controllers > Wii Remote 1 Metroid Configure > PrimeHack`
 
 ![PrimeHackTab](https://i.imgur.com/mjoLvXx.png)
 
