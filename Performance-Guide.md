@@ -61,7 +61,7 @@ If you have high-end strong GPU, **Synchronous (Ubershaders)** can help even mor
 
 **Compile Shaders Before Starting** compiles the shaders when you start the game, rather than as you play the game. Compiling shaders blocks the CPU thread, thus causing stutters and slowdowns. The first time you run the game can take between 2-10 minutes however the next time you launch the game will be much faster as it only needs to do this once.
 
-![General](https://i.imgur.com/36mMSUh.png)
+![General](https://i.imgur.com/GZfIY4D.png)
 
 ## Enhancements
 
@@ -70,7 +70,7 @@ If you have high-end strong GPU, **Synchronous (Ubershaders)** can help even mor
 - **Anisotropic Filtering** can make the game look better with very little hit on performance. Setting this to **16x** will cause no problems for most systems.
 - **Scaled EFB Copy** makes higher resolutions look better, this slightly increases the GPU load. Systems with a dedicated GPU will probably not notice any performance decrease.
 
-![Enhancements](https://i.imgur.com/GZfIY4D.png)
+![Enhancements](https://i.imgur.com/36mMSUh.png)
 
 ## Hacks
 
