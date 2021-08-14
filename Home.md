@@ -4,10 +4,5 @@ This is the guide to using PrimeHack and getting the best experience out of the 
 
 This guide was written by SirMangler. We're always looking to improve this knowledge-base. 
 
-Pages needing to be done:
-
- - Controller Guide
- - Default Controls Guide/Reference
-
 # Discord
 https://discord.gg/tchQne2
