@@ -1,5 +1,5 @@
 # Before you begin
-This profile *does not* cover how to connect your controller to your computer. There are thousands of online tutorials to help you do this. Switch controllers and Playstation controllers will not connect automatically, here are the recommended tools to help you do this:
+This guide *does not* cover how to connect your controller to your computer. There are thousands of online tutorials to help you do this. Switch controllers and Playstation controllers will not connect automatically, here are the recommended tools to help you do this:
 - **Switch Controllers**: https://github.com/Davidobot/BetterJoy
 - **Playstation 4 Controllers**: https://ryochan7.github.io/ds4windows-site/
 - **Playstation 3 Controllers**: https://github.com/nefarius/ScpToolkit/releases
