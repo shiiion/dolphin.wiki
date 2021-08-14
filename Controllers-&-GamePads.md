@@ -5,7 +5,7 @@ This profile *does not* cover how to connect your controller to your computer. T
 - **Playstation 3 Controllers**: https://github.com/nefarius/ScpToolkit/releases
 
 # PrimeHack and Controllers
-PrimeHack natively supports controller input with our `Controller Mode` option. We have a basic controller profile available for Metroid Prime Trilogy, which you may wish to use or view as an example profile if you would rather tailor one yourself. This profile was designed with a Playstation 4 Controller using [DS4Windows](https://github.com/Ryochan7/DS4Windows), this means the profile should support any controller using **XInput**. It does not come with gyro aiming by default.
+PrimeHack natively supports controller input with our `Controller Mode` option, this means you can setup PrimeHack with nearly any controller available. We have a basic controller profile available for Metroid Prime Trilogy, which you may wish to use or view as an example profile if you would rather tailor one yourself. This profile was designed with a Playstation 4 Controller using [DS4Windows](https://github.com/Ryochan7/DS4Windows), this means the profile should support any controller using **XInput**. It does not come with gyro aiming by default.
 
 ## PrimeHack XInput Controller Profile
 https://drive.google.com/file/d/1NPypjUh_HoI-UGTNHWWSmDRbNw9_OICJ/view?usp=sharing
