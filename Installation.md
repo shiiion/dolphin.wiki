@@ -13,6 +13,7 @@ _[See here for a full list of supported games!](https://github.com/shiiion/dolph
   - [Changing PrimeHack Settings](https://github.com/shiiion/dolphin/wiki/Installation#changing-primehack-settings)
   - [Beams and Visors](https://github.com/shiiion/dolphin/wiki/Installation#beams-and-visors)
   - [PrimeHack Defaults (Important)](https://github.com/shiiion/dolphin/wiki/Installation#primehack-defaults-important)
+  - [Controllers & GamePads Guide](https://github.com/shiiion/dolphin/wiki/Controllers-&-GamePads)
   - [Performance Guide](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
   - [Glitches and Bugs](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs)
 
