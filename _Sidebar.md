@@ -3,6 +3,8 @@
 
 [Settings](https://github.com/shiiion/dolphin/wiki/Installation#settings)
 
+[Controllers](https://github.com/shiiion/dolphin/wiki/Controllers-&-GamePads)
+
 ### [Performance Guide](Performance-Guide)
 [Foreword](https://github.com/shiiion/dolphin/wiki/Performance-Guide#foreword)
 
