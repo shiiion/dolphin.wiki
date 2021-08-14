@@ -95,7 +95,7 @@ See the *default controls guide (to be completed)*
 ![Defaults](https://i.imgur.com/VqIKxvm.png)
 
 ## Setting up a Controller
-*To be completed*
+[See the controllers & gamepads guide..](https://github.com/shiiion/dolphin/wiki/Controllers-&-GamePads)
 
 ## Performance Guide
 [See the performance guide page..](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
