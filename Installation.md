@@ -89,8 +89,6 @@ By *default*, you select **Scan Visor** by pressing `E + 1`, the same way you do
 ## PrimeHack Defaults (Important)
 PrimeHack has defaults designed to play all three Metroid games. This includes controls to change beams and visors, and motion controls in Prime 3. We highly recommend you use our defaults as a base profile when making a new one.
 
-See the *default controls guide (to be completed)*
-
 **We highly recommend you press this button to ensure these defaults are selected.**
 
 ![Defaults](https://i.imgur.com/VqIKxvm.png)
