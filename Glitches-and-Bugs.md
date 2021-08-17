@@ -11,6 +11,11 @@ The number one biggest cause of visual glitches is `Dual Core` mode, which creat
 
 The frequency of de-syncs massively depends on hardware and settings. Hardware closer to the higher end can often evade the desyncs, and use the most optimal settings. See the next section for that setup.
 
+### GFX FIFO: Unknown Opcode
+This issue is usually caused by desyncs on particular GPUs such as the Intel HD series. You may try resolve by changing your video backend to `D3D11`, otherwise your only option is to **disable Dual Core**.
+
+![](https://i.imgur.com/9vLHWpv.png)
+
 # Most Optimal Setup
 
 ## Game Properties
