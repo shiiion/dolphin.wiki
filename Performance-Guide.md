@@ -30,7 +30,7 @@ Single Core performance is the most important for Dolphin. The majority of proce
 
 You can go to the Game Properties by right clicking your game and selecting `Properties`. 
 
-- **Enable Dual Core** allows for much better performance. This places some graphics processing on a new thread, but can cause visual glitches. Ideally you want this on.
+- **Enable Dual Core** allows for much better performance. This places some graphics processing on a new thread, but can cause [visual glitches & desyncs](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#why-do-visual-glitches-occur-aka-desyncs). Ideally you want this on.
 - **Synchronize GPU thread** causes a slowdown, but resolves many visual glitches. Ideally you want this off.
 - **Speed up Disc Transfer Rate** makes doors open faster. May cause stutters when loading new rooms. This can be fixed by increasing the Emulated CPU clock speed to 150%, but it requires slightly stronger hardware. Some people prefer this to be off for the authentic slow door opening experience. 
 - **DSP HLE (fast)** overrides the audio engine (found in `Config` **>** `Audio`). HLE can give a significant performance increase but may be less stable/potentially poorer audio than LLE.
