@@ -54,7 +54,7 @@ The video backend is very important for better performance.
 ### Shader Compilation
 Shader Compilation is a common cause for stuttering, especially when entering new rooms. 
 
-We recommend **Asynchronous (Ubershaders)**.
+We recommend **Hybrid(Asynchronous) Ubershaders**.
 
 If you have high-end strong GPU, **Synchronous (Ubershaders)** can help even more with reducing stuttering at the cost of high GPU performance.
 (Warning: This is very performance heavy and only recommended if you have a very high-end GPU)
