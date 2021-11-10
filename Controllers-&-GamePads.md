@@ -9,7 +9,7 @@ PrimeHack natively supports controller input with our `Controller Mode` option, 
 
 This profile was designed with a Playstation 4 Controller using [DS4Windows](https://github.com/Ryochan7/DS4Windows), this means the profile should support any controller using **XInput**. It does not come with gyro aiming by default.
 
-## PrimeHack XInput Controller Profile
+## PrimeHack XInput Controller Profile (Wii Versions)
 https://drive.google.com/file/d/1NPypjUh_HoI-UGTNHWWSmDRbNw9_OICJ/view?usp=sharing
 
 To add this:
