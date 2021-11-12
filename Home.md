@@ -4,7 +4,7 @@ This is the guide to using PrimeHack and getting the best experience out of the 
 
 This guide was written by SirMangler. We're always looking to improve this knowledge-base. 
 
-Please see the pages on your left! (On Desktop)
+Please see the pages on your right! (On Desktop)
 
 # Discord
 https://discord.gg/tchQne2
