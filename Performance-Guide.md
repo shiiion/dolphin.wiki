@@ -76,7 +76,7 @@ If you have high-end strong GPU, **Exclusive(Synchronous) Ubershaders** can help
 
 - **Store EFB Copies to Texture Only** increases performance in some areas and reduces the performance drop from various events like entering water. Without *Auto Toggle EFB* enabled this will break Scan Visor in Prime 2 and Prime 3.
 - **Ignore Format Changes** gives a slight performance increase.
-- **Fast Depth Calculation** gives a performance increase on some hardware.
+- **Fast Depth Calculation** gives a performance increase, but in rare cases may cause texture flickering.
 
 ![Hacks](https://i.imgur.com/dKufmAR.png)
 
