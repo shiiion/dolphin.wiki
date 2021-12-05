@@ -21,4 +21,6 @@
 
 [Known PrimeHack Bugs](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#known-primehack-bugs)
 
+### [Cheats](https://github.com/shiiion/dolphin/wiki/Cheats)
+
 ### [Frequently Asked Questions](Frequently-Asked-Questions)
