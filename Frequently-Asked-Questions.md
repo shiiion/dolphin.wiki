@@ -46,7 +46,13 @@ The lower the FPS, the slower your game runs. [See the performance guide page..]
 ### What platforms is PrimeHack on?
 We primarily support Windows. 
 
-PrimeHack also works on **Linux**. You must [build it yourself](https://wiki.dolphin-emu.org/index.php?title=Building_Dolphin_on_Linux#Step_1_-_Installing_the_Dependencies) or use an [**unofficial** build](https://build.opensuse.org/package/show/home:KAMiKAZOW:Emulators/primehack).
+PrimeHack also works on **Linux**. There are two official packages:
+
+**Arch** <https://aur.archlinux.org/packages/dolphin-emu-primehack-git/>
+
+**OpenSUSE** <https://build.opensuse.org/package/show/home:KAMiKAZOW:Emulators/primehack>
+
+You can also compile PrimeHack yourself fairly easily. This is currently required if you want a **portable** installation.
 
 Unfortunately there is no MacOS support or Android support. We are very open to any developers who would like to introduce support to more platforms.
 
