@@ -15,6 +15,6 @@
 
 [Hacks Tab](https://github.com/shiiion/dolphin/wiki/Glitches-and-Bugs#hacks-tab)
 
-### [Cheats](https://github.com/shiiion/dolphin/wiki/Cheats)
+### [PrimeHack Cheats](https://github.com/shiiion/dolphin/wiki/Cheats)
 
 ### [Frequently Asked Questions](Frequently-Asked-Questions)
