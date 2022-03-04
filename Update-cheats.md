@@ -1,7 +1,7 @@
 # PrimeHack Cheats
 **Note:** In order to use cheats, you must have Cheats enabled in `Config` > `General`
 
-![Cheats Tab](https://i.imgur.com/nH87ItY.png)
+![Cheats Tab](https://user-images.githubusercontent.com/40663462/156822554-48512876-5092-46eb-a0e1-a4fdc16df5a0.png)
 
 ## Noclip
 This cheat adds source-engine style Noclip into the game, allowing you to fly and move through walls and surfaces with no physics.
@@ -23,3 +23,6 @@ This cheat seamlessly removes the cost requirement of friend vouchers in the Tri
 
 ## Display Hud Popup on Pickup Acquire
 This removes the pop-up screen normally seen when acquiring pickups. 
+
+## Unlock Hypermode Difficulty
+This cheat allows you to select the Hypermode difficulty from the start.
