@@ -46,13 +46,15 @@ The lower the FPS, the slower your game runs. [See the performance guide page..]
 ### What platforms is PrimeHack on?
 We primarily support Windows. 
 
-PrimeHack also works on **Linux**. There are two official packages:
+PrimeHack also works on **Linux**. The official packages are:
+
+**Flatpak:** `flatpak install flathub io.github.shiiion.primehack`
 
 **Arch** <https://aur.archlinux.org/packages/dolphin-emu-primehack-git/>
 
 **OpenSUSE** <https://build.opensuse.org/package/show/home:KAMiKAZOW:Emulators/primehack>
 
-You can also compile PrimeHack yourself fairly easily. This is currently required if you want a **portable** installation.
+Or you can also compile PrimeHack yourself fairly easily. This is currently required if you want a **portable** installation.
 
 Unfortunately there is no MacOS support or Android support. We are very open to any developers who would like to introduce support to more platforms.
 
