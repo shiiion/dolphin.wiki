@@ -1,7 +1,7 @@
 ### What versions of Metroid Prime are supported?
 These are the games we support currently:
 
-![Chart](https://i.imgur.com/26Yq6zb.png)
+![Chart](https://i.imgur.com/ocvad4c.png)
 
 ### Where can I download PrimeHack?
 [See the downloading guide..](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
