@@ -7,9 +7,9 @@ This guide *does not* cover how to connect your controller to your computer. The
 # PrimeHack and Controllers
 PrimeHack natively supports controller input with our `Controller Mode` option, this means you can setup PrimeHack with nearly any input device available. We have a basic controller profile available for Metroid Prime Trilogy, which you may wish to use or view as an example profile if you would rather tailor one yourself. 
 
+## PrimeHack XInput Controller Profile (Wii Version) by **jvook**
 This profile was designed for **XInput**, so any controller using this API should be compatible with this profile.
 
-## PrimeHack XInput Controller Profile (Wii Versions) by **jvook**
 https://drive.google.com/file/d/1Rdn1s2kaav_ytJ7Nt-ZLFqbRriOUD14z/view?usp=sharing
 
 To add this:
