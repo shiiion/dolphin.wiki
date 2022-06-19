@@ -7,10 +7,10 @@ This guide *does not* cover how to connect your controller to your computer. The
 # PrimeHack and Controllers
 PrimeHack natively supports controller input with our `Controller Mode` option, this means you can setup PrimeHack with nearly any input device available. We have a basic controller profile available for Metroid Prime Trilogy, which you may wish to use or view as an example profile if you would rather tailor one yourself. 
 
-This profile was designed with a Playstation 4 Controller using [DS4Windows](https://github.com/Ryochan7/DS4Windows), this means the profile should support any controller using **XInput**. It does not come with gyro aiming by default.
+This profile was designed for **XInput**, so any controller using this API should be compatible with this profile.
 
-## PrimeHack XInput Controller Profile (Wii Versions)
-https://drive.google.com/file/d/1NPypjUh_HoI-UGTNHWWSmDRbNw9_OICJ/view?usp=sharing
+## PrimeHack XInput Controller Profile (Wii Versions) by **jvook**
+https://drive.google.com/file/d/1Rdn1s2kaav_ytJ7Nt-ZLFqbRriOUD14z/view?usp=sharing
 
 To add this:
 1. Navigate to your Dolphin configuration folder (under `Documents/Dolphin Emulator` on Windows non-portable), add the downloaded file to your `Config/Profiles/Wiimote` folder. Create the folders if they do not exist.
