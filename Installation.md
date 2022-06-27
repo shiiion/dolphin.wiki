@@ -1,5 +1,7 @@
 _[See here for a full list of supported games!](https://github.com/shiiion/dolphin/wiki/Frequently-Asked-Questions#does-this-work-with-the-gamecube-versions-of-metroid-prime)_
 
+[Video Quick Install Guide..](https://youtu.be/gwlSF1PfcGI)
+
 # Navigation
 - [Downloading (Windows)](https://github.com/shiiion/dolphin/wiki/Installation#downloading)
   - [PrimeHack Updater](https://github.com/shiiion/dolphin/wiki/Installation#primehack-updater)
