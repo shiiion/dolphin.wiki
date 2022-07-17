@@ -13,7 +13,7 @@ This profile was designed for **XInput**, so any controller using this API shoul
 https://drive.google.com/file/d/1Rdn1s2kaav_ytJ7Nt-ZLFqbRriOUD14z/view?usp=sharing
 
 To add this:
-1. Navigate to your Dolphin configuration folder (under `Documents/Dolphin Emulator` on Windows non-portable), add the downloaded file to your `Config/Profiles/Wiimote` folder. Create the folders if they do not exist.
+1. Navigate to your Dolphin configuration folder (under `Documents/Dolphin Emulator/Config` on Windows non-portable, and `/home/deck/.var/app/io.github.shiiion.primehack/config/dolphin-emu/` on the Linux flatpak), add the downloaded file to your `/Profiles/Wiimote` folder. Create the folders if they do not exist.
 2. Go to `Controllers` > `Wiimote 1 [Metroid (Wii Remote)] Configure` > `Profile "PrimeHack XInput GamePad"` > `Load`
 
 You may view the control scheme in the same window.
