@@ -44,19 +44,19 @@ You may also want to try the more stable `DSP LLE Recompiler` engine in the same
 The lower the FPS, the slower your game runs. [See the performance guide page..](https://github.com/shiiion/dolphin/wiki/Performance-Guide)
 
 ### What platforms is PrimeHack on?
-We primarily support Windows. 
+We primarily support **Windows**, **Linux** and **Mac**. 
 
-PrimeHack also works on **Linux**. The official packages are:
+Prebuilt **Mac** binaries (requires GitHub login): 
+https://github.com/shiiion/dolphin/actions
 
-**Flatpak:** `flatpak install flathub io.github.shiiion.primehack`
-
-**Arch** <https://aur.archlinux.org/packages/dolphin-emu-primehack-git/>
-
-**OpenSUSE** <https://build.opensuse.org/package/show/home:KAMiKAZOW:Emulators/primehack>
+Official **Linux** Packages:
+- **Flatpak:** `flatpak install flathub io.github.shiiion.primehack`
+- **Arch** <https://aur.archlinux.org/packages/dolphin-emu-primehack-git/>
+- **OpenSUSE** <https://build.opensuse.org/package/show/home:KAMiKAZOW:Emulators/primehack>
 
 Or you can also compile PrimeHack yourself fairly easily. This is currently required if you want a **portable** installation.
 
-Unfortunately there is no MacOS support or Android support. We are very open to any developers who would like to introduce support to more platforms.
+Unfortunately there is no Android support. We are very open to any developers who would like to introduce support to more platforms.
 
 ### Can I set my sensitivity to be the same as Source games?
 
