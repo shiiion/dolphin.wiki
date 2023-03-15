@@ -88,7 +88,3 @@ If you have high-end strong GPU, **Exclusive(Synchronous) Ubershaders** can help
 
 - **Auto Toggle EFB copies to Texture** disables `Store EFB Copies to Texture Only` while the scan visor is active in Prime 2 and Prime 3.
 - **Disable Culling** is a more intensive setting as it disables the normal culling the game does. This setting is automatically enabled on FoVs above 94.
-
-# NVIDIA users
-It is rare but on some occasions users find they get better performance on [Ishiiruka](https://github.com/shiiion/Ishiiruka/) using the **Vulkan** video backend, however Ishiiruka is based on a much older version of Dolphin and should be expected to be have more bugs.
-I suggest you try this if you find the regular version of PrimeHack is having very poor performance.
