@@ -6,5 +6,7 @@ This guide was written by SirMangler. We're always looking to improve this knowl
 
 Please see the pages on your right! (On Desktop)
 
+### [Download PrimeHack here!](https://github.com/shiiion/dolphin/releases/latest)
+
 # Discord
 https://discord.gg/tchQne2
