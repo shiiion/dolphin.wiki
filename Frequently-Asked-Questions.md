@@ -51,8 +51,9 @@ https://github.com/shiiion/dolphin/actions
 
 Official **Linux** Packages:
 - **Flatpak:** `flatpak install flathub io.github.shiiion.primehack`
-- **Arch** <https://aur.archlinux.org/packages/dolphin-emu-primehack-git/>
 - **OpenSUSE** <https://build.opensuse.org/package/show/home:KAMiKAZOW:Emulators/primehack>
+
+The **AUR** is not official and may be outdated or contain additional patches.
 
 Or you can also compile PrimeHack yourself fairly easily. This is currently required if you want a **portable** installation.
 
